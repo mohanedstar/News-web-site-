@@ -1,0 +1,335 @@
+/* إعدادات عامة */
+body {
+    font-family: 'Tahoma', sans-serif;
+    direction: rtl;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+    color: #222;
+  }
+  
+  a {
+    text-decoration: none;
+    color: #003366;
+  }
+  
+  img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+  
+  }
+  main{
+    max-width: 400px; margin: 50px auto;
+  }
+  
+  /* رأس الصفحة */
+  header {
+    background-color: #003366;
+    /* background-color:black; */
+    color: white;
+    padding: 20px;
+    text-align: center;
+  }
+  
+  header .logo {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    flex-wrap: wrap;
+  }
+  
+  header .logo img {
+    width: 50px;
+    height: 50px;
+  }
+  
+  nav ul {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    list-style: none;
+    padding: 0;
+    margin: 15px 0 0 0;
+    gap: 10px;
+  }
+  
+  nav ul li a {
+    color: white;
+    padding: 6px 12px;
+    border-radius: 4px;
+    transition: 0.3s;
+  }
+  
+  nav ul li a:hover {
+    background-color: #005599;
+    border-radius: 20px 0px;
+  }
+  
+  /* نموذج البحث */
+  form {
+    display: flex;
+    justify-content: center;
+    gap: 5px;
+    margin-top: 15px;
+    flex-wrap: wrap;
+  }
+  #sing {
+    display: flex;
+    justify-content: center;
+    gap: 5px;
+    margin-top: 15px;
+    flex-wrap: wrap;
+   padding: 4%;
+   background-color:aquamarine;
+   box-shadow: 1px 2px 2px 4px rgb(29, 212, 151);
+   border-radius: 20px 0px;
+  }
+  
+
+  form input{
+    padding: 8px;
+    border-radius: 20px;
+    border: 1px solid #ccc;
+    width: 200px;
+  }
+  
+  form button {
+    padding: 8px 14px;
+    border: none;
+    background-color: #0066cc;
+    color: white;
+    border-radius: 20px;
+ 
+    cursor: pointer;
+  }
+  
+  form button:hover {
+    background-color: #004c99;
+  }
+  
+  /* المحتوى الرئيسي */
+  main {
+    padding: 20px;
+    max-width: 1000px;
+    margin: auto;
+  }
+  
+  
+  .latest-news h2 {
+    color: #003366;
+    margin-bottom: 20px;
+  }
+  
+  .news-card {
+    background: #fff;
+    border-radius: 6px;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.1);
+    padding: 15px;
+    margin-bottom: 20px;
+  }
+  
+  .news-card h3 {
+    margin-top: 10px;
+  }
+  
+  .news-card p {
+    color: #555;
+  }
+  
+  .news-card small {
+    color: #999;
+    display: block;
+    margin-top: 10px;
+  }
+
+  
+  /* التذييل */
+  footer {
+    background-color: #003366;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+  }
+
+ 
+  /* الوضع الليلي */
+  .dark-mode {
+    background-color: #121212;
+    color: #ddd;
+  }
+  .dark-mode .comment-form,
+  .dark-mode header,
+  .dark-mode footer,
+  .dark-mode .news-card {
+    background-color: #1e1e1e;
+  }
+  
+  se{color:yellowgreen}
+  .dark-mode nav ul li a {
+    color: #ffcc00;
+  }
+
+
+.did{
+  margin-top: 10px;
+  height:fit-content;
+  width:fit-content;
+  border: 2px,solid,orange;
+  padding:8px;
+  border-radius:20px 0px;
+
+}
+.did a{
+  color:yellowgreen;
+  
+}
+.did a:hover{
+  color: aqua;
+  
+
+}
+#logout-a{
+  color:aqua;
+}
+#logout-a:hover{
+  color:red;
+}
+
+  /* 🔵 قسم التعليقات */
+.comments-section {
+  max-width: 800px;
+  margin: 40px auto;
+  padding: 20px;
+  background-color: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  direction: rtl;
+}
+
+/* 🔤 عنوان القسم */
+.comments-section h3 {
+  font-size: 24px;
+  margin-bottom: 20px;
+  color: #222;
+  text-align: right;
+}
+
+/* 💬 نموذج كتابة تعليق */
+.comment-form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  
+}
+
+ textarea {
+  padding: 12px;
+  font-size: 16px;
+  border-radius: 12px;
+  border: 1px solid #ccc;
+  resize: vertical;
+  transition: border-color 0.3s;
+  
+}
+
+textarea:focus {
+  border-color: #007bff;
+  outline: none;
+}
+
+/* ✅ زر إرسال التعليق */
+button {
+  align-self: flex-end;
+  padding: 10px 18px;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: background-color 0.3s, transform 0.2s;
+}
+
+button:hover {
+  background-color: #0056b3;
+  transform: scale(1.03);
+}
+
+/* 💭 كل تعليق */
+.comment {
+  background-color: hsl(0, 18%, 93%);
+  
+  padding: 15px;
+  margin-top: 20px;
+  border-radius: 10px;
+  border: 1px solid #eee;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.04);
+ 
+}
+
+.comment p {
+  margin: 5px 0;
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+.comment small {
+  color: #777;
+  font-size: 13px;
+  display: block;
+  text-align: left;
+}
+
+
+/* 📱 تصميم متجاوب */
+@media (max-width: 600px) {
+  .comments-section {
+    padding: 10px;
+  }
+
+  .comment-form textarea {
+    font-size: 14px;
+  }
+
+  .comment-form button {
+    font-size: 14px;
+    padding: 8px 14px;
+  }
+
+  .comments-section h3 {
+    font-size: 20px;
+  }
+}
+
+ 
+  
+  /* ✅ تصميم متجاوب */
+  @media (max-width: 768px) {
+    header .logo {
+      flex-direction: column;
+    }
+  
+    nav ul {
+      flex-direction: column;
+      align-items: center;
+    }
+  
+    form {
+      flex-direction: column;
+      align-items: center;
+    }
+  
+    form input[type="text"] {
+      width: 90%;
+    }
+  
+    .news-card {
+      padding: 10px;
+    }
+
+   
+  }
+  

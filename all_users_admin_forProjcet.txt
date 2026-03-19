@@ -1,0 +1,3 @@
+the users is tow , tow@gamil.com:1234
+the admin is : star , star@gamil.com , passworld:1234
+the admin is : news_website, news@gamil.com , passworld:1234
